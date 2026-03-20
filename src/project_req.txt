@@ -1,0 +1,31 @@
+1. to initizlise the project 
+    - cargo run init /path/to/your/project
+    - by doing that each file in the directory will be scanned 
+      and a date and priority will be assigned to it and stored in a json file in the 
+      same directory with the name .project_manager.json
+
+2. when user run cargo run update /path/to/your/project
+   or cargo run -u /path/to/your/project for short
+    - the project manager will scan the directory and update the json file with the new 
+      files and remove the deleted files
+
+3. when user want to assign a priority to a file
+    - cargo run assign {option as string} {priority as integer} /path/to/your/project
+    - option can be either easy or medium or hard accoriding to the question difficulty
+    - priority is an integer value that represents the priority of the file
+
+    after this command is executed all the file which have option in there file name 
+    will be assigned the priority value in the json file
+
+4. when user want to list all the files in the project with their priority
+    - cargo run list /path/to/your/project
+    - this command will read the json file and list all the files with their priority
+      in a sorted manner according to the priority value
+
+5. when use want to separate file based on top priority
+    - cargo run separate {no of files to separate} /path/to/your/project
+    - this command will read the json file and separate the top n files with highest priority
+      into a new directory called top_priority in the same project directory
+
+6 when user run cargo run help
+    - this command will display all the available commands and their usage

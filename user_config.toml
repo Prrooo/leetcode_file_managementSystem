@@ -1,0 +1,4 @@
+
+    [ignore]
+    files = [".env", ".gitignore", "target", "node_modules",".gitignore",".git"]
+    

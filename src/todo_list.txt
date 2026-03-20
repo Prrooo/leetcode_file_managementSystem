@@ -1,0 +1,4 @@
+-> complete 5 . when use want to separate file based on top priority
+    - cargo run separate {no of files to separate} /path/to/your/project
+    - this command will read the json file and separate the top n files with highest priority
+      into a new directory called top_priority in the same project directory
